@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "potionautouse",
+	"version": "${version}",
+	"name": "Potion Auto Use",
+	"description": "Adds a keybind that drinks one of each configured potion from your inventory, then puts your inventory back the way it was.",
+	"authors": [
+		"Potion Auto Use contributors"
+	],
+	"license": "MIT",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dev.potionautouse.PotionAutoUseClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "potionautouse.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
